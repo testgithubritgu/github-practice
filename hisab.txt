@@ -1,2 +1,1 @@
-hey this is first commit
-this is feature navbar
+this is footer pls merger my code
